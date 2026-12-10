@@ -16,7 +16,7 @@ class GoalTracks(Range):
     display_name = "Goal Tracks Count"
     range_start = 0
     range_end = 200
-    default = 10
+    default = 40
 
 class GoalTrack(TextChoice):
     """
@@ -108,7 +108,7 @@ class TrackGating(Choice):
     option_off = 0
     option_on = 1
     option_loose = 2
-    default = 1
+    default = 2
 
 class DifficultyGating(Choice):
     """
@@ -183,7 +183,7 @@ class RemovedTracks(OptionList):
     """
     display_name = "Removed Tracks"
     valid_keys = list(map(lambda t: t["name"], tracks.TRACK_LIST))
-    default = []
+    default = ["Eine (CHAMP MIX)", "Trombone Champ Medley"] # requires a completed save
 
 # TODO: DisablePlayLocations(Toggle) - when enabled, removes the "Play: X" locations (halves location count)
 
@@ -317,15 +317,15 @@ option_groups = [
 
 option_presets = {
     "default": {
-        "goal": 10,
+        "goal": 40,
         "goal_track": "none",
-        "rating": "A",
+        "rating": "B",
         "rating_start": "S",
         "easy_track": 3,
         "hot_dogs": 10,
         "extra_hot_dogs": 0,
 
-        "track_gating": "on",
+        "track_gating": "loose",
         "difficulty_gating": "progressive",
 
         "min_diff": 3,
@@ -334,7 +334,7 @@ option_presets = {
         "celeste": False,
         "pizza_tower": False,
         "undertale_deltarune": False,
-        "removed_tracks": [],
+        "removed_tracks": ["Eine (CHAMP MIX)", "Trombone Champ Medley"],
 
         "trap_flip": 0,
         "trap_deaf": 0,
