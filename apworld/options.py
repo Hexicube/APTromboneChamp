@@ -183,7 +183,7 @@ class RemovedTracks(OptionList):
     """
     display_name = "Removed Tracks"
     valid_keys = list(map(lambda t: t["name"], tracks.TRACK_LIST))
-    default = ["Eine (CHAMP MIX)", "Trombone Champ Medley"] # requires a completed save
+    default = ["Eine (CHAMP MIX)", "T. Champ Medley"] # requires a completed save
 
 # TODO: DisablePlayLocations(Toggle) - when enabled, removes the "Play: X" locations (halves location count)
 
